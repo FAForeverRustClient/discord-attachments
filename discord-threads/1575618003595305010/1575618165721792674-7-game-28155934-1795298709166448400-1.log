@@ -1,0 +1,1012 @@
+info: Client version: 1.0.2
+info: Game version: 3841
+info: Game type: faf
+info: Process - priority set to: 'above normal'
+info: Process - affinity set to: 252
+info: Loading custom vault path: C:/Users/james/Documents/My Games/Gas Powered Games/Supreme Commander Forged Alliance
+info: Found mod icons in 4k commander, mounted at: /textures/ui/common/game/strategicicons/4k commander
+info: Found mod icons in 4k extractors, mounted at: /textures/ui/common/game/strategicicons/4k extractors
+info: Found mod icons in calibersarty, mounted at: /textures/ui/common/game/strategicicons/calibersarty
+info: Found mod icons in calibersexp, mounted at: /textures/ui/common/game/strategicicons/calibersexp
+info: Found mod icons in calibershqicons, mounted at: /textures/ui/common/game/strategicicons/calibershqicons
+info: Found mod icons in calibersnavalicons, mounted at: /textures/ui/common/game/strategicicons/calibersnavalicons
+info: Found mod icons in calibersnuke, mounted at: /textures/ui/common/game/strategicicons/calibersnuke
+info: Found mod icons in calibersradar, mounted at: /textures/ui/common/game/strategicicons/calibersradar
+info: Found mod icons in penguins icon mod, mounted at: /textures/ui/common/game/strategicicons/penguins icon mod
+info: Found mod icons in redux acu icons, mounted at: /textures/ui/common/game/strategicicons/redux acu icons
+info: Found mod icons in uniticons, mounted at: /textures/ui/common/game/strategicicons/uniticons
+info: mounting content: effects.nx2
+info: mounting content: env.nx2
+info: mounting content: etc.nx2
+info: mounting content: loc.nx2
+info: mounting content: lua.nx2
+info: mounting content: meshes.nx2
+info: mounting content: projectiles.nx2
+info: mounting content: textures.nx2
+info: mounting content: units.nx2
+info: mounting content: effects.scd
+info: mounting content: env.scd
+info: mounting content: loc_US.scd
+info: mounting content: meshes.scd
+info: mounting content: mods.scd
+info: mounting content: objects.scd
+info: mounting content: projectiles.scd
+info: mounting content: props.scd
+info: mounting content: skins.scd
+info: mounting content: textures.scd
+info: mounting content: units.scd
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\8 - badlands_v4.v0001', mounted as '/maps/8 - badlands_v4.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\abhor.v0004', mounted as '/maps/abhor.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\abrogation.v0004', mounted as '/maps/abrogation.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_adrastea.v0004', mounted as '/maps/adaptive_adrastea.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_algun.v0003', mounted as '/maps/adaptive_algun.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_archsimkats_valley.v0003', mounted as '/maps/adaptive_archsimkats_valley.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_argon.v0002', mounted as '/maps/adaptive_argon.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_asteroid_sparky.v0001', mounted as '/maps/adaptive_asteroid_sparky.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_azurean_isles.v0017', mounted as '/maps/adaptive_azurean_isles.v0017/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_canis_river.v0002', mounted as '/maps/adaptive_canis_river.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_corona.v0002', mounted as '/maps/adaptive_corona.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_crateria.v0013', mounted as '/maps/adaptive_crateria.v0013/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_diversity.v0002', mounted as '/maps/adaptive_diversity.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_emikochi.v0003', mounted as '/maps/adaptive_emikochi.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_fangtooth_islands.v0004', mounted as '/maps/adaptive_fangtooth_islands.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_flooded_tabula_rasa.v0002', mounted as '/maps/adaptive_flooded_tabula_rasa.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_hilly_plateau.v0003', mounted as '/maps/adaptive_hilly_plateau.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_hrungdaks_canyon.v0002', mounted as '/maps/adaptive_hrungdaks_canyon.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_hutts_clutch.v0032', mounted as '/maps/adaptive_hutts_clutch.v0032/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_islet.v0004', mounted as '/maps/adaptive_islet.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_kusoge.v0003', mounted as '/maps/adaptive_kusoge.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_long_john_silver.v0005', mounted as '/maps/adaptive_long_john_silver.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_maridia.v0003', mounted as '/maps/adaptive_maridia.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_metir.v0002', mounted as '/maps/adaptive_metir.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_millennium.v0006', mounted as '/maps/adaptive_millennium.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_monument_valley.v0005', mounted as '/maps/adaptive_monument_valley.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_ndera.v0002', mounted as '/maps/adaptive_ndera.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_onslaught.v0001', mounted as '/maps/adaptive_onslaught.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_oscars_graveyard.v0004', mounted as '/maps/adaptive_oscars_graveyard.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_pandemonium_pass.v0002', mounted as '/maps/adaptive_pandemonium_pass.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_parched_river.v0003', mounted as '/maps/adaptive_parched_river.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_pillars_of_sand.v0001', mounted as '/maps/adaptive_pillars_of_sand.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_point_of_reason.v0002', mounted as '/maps/adaptive_point_of_reason.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_project_albus.v0007', mounted as '/maps/adaptive_project_albus.v0007/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_project_dust.v0003', mounted as '/maps/adaptive_project_dust.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_project_luminary_maxima.v0007', mounted as '/maps/adaptive_project_luminary_maxima.v0007/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_salt_and_pepper.v0003', mounted as '/maps/adaptive_salt_and_pepper.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_sin.v0004', mounted as '/maps/adaptive_sin.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_skadi.v0002', mounted as '/maps/adaptive_skadi.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_tabula_rasa.v0007', mounted as '/maps/adaptive_tabula_rasa.v0007/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_terminus_of_hope.v0001', mounted as '/maps/adaptive_terminus_of_hope.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_tourmaline.v0004', mounted as '/maps/adaptive_tourmaline.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_turtle_beach.v0005', mounted as '/maps/adaptive_turtle_beach.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_twin_rivers.v0002', mounted as '/maps/adaptive_twin_rivers.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\adaptive_wonder.v0001', mounted as '/maps/adaptive_wonder.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\africa 4v4', mounted as '/maps/africa 4v4/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\ambush the enemy  2v2.v0001', mounted as '/maps/ambush the enemy  2v2.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\amoor.v0003', mounted as '/maps/amoor.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\arcane.v0001', mounted as '/maps/arcane.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\argon.v0003', mounted as '/maps/argon.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\assupian.v0004', mounted as '/maps/assupian.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\astro_crater_battles_4x4_rich_huge.v0004', mounted as '/maps/astro_crater_battles_4x4_rich_huge.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\astro_crater_battles_open_4x4_v7.v0001', mounted as '/maps/astro_crater_battles_open_4x4_v7.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\astro_crater_reworked_4x4_rich.v0003', mounted as '/maps/astro_crater_reworked_4x4_rich.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\astro_crater_rise_reworked_5x5.v0005', mounted as '/maps/astro_crater_rise_reworked_5x5.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\autumn.v0001', mounted as '/maps/autumn.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\azalea_gardens.v0004', mounted as '/maps/azalea_gardens.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\azog.v0001', mounted as '/maps/azog.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\a_xander6_adaptive.v0002', mounted as '/maps/a_xander6_adaptive.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\bronkel.v0002', mounted as '/maps/bronkel.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\cadmium_green.v0001', mounted as '/maps/cadmium_green.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\canis 4v4 spezial edition.v0001', mounted as '/maps/canis 4v4 spezial edition.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\canis 4v4 spezial edition.v0002', mounted as '/maps/canis 4v4 spezial edition.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\canis 5v5  fixed edition', mounted as '/maps/canis 5v5  fixed edition/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\canis_open.v0002', mounted as '/maps/canis_open.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\casseopeia.v0002', mounted as '/maps/casseopeia.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\chiron.v0003', mounted as '/maps/chiron.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\clarkes_retreat.v0006', mounted as '/maps/clarkes_retreat.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\coastal bridge', mounted as '/maps/coastal bridge/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\cobalt valley v1', mounted as '/maps/cobalt valley v1/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\cobalt_canyon_v3', mounted as '/maps/cobalt_canyon_v3/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\coldfire_crossing.v0001', mounted as '/maps/coldfire_crossing.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\corona', mounted as '/maps/corona/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\crash_site.v0003', mounted as '/maps/crash_site.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\crossfire_canal_-_faf_version.v0002', mounted as '/maps/crossfire_canal_-_faf_version.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\darkfall.v0003', mounted as '/maps/darkfall.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\desert crisis.v0001', mounted as '/maps/desert crisis.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\desert_arena_-_faf_version.v0002', mounted as '/maps/desert_arena_-_faf_version.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\desert_planet_ii_faf_version.v0003', mounted as '/maps/desert_planet_ii_faf_version.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\desolation.v0005', mounted as '/maps/desolation.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\ditch reborn.v0001', mounted as '/maps/ditch reborn.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\diversity.v0008', mounted as '/maps/diversity.v0008/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\dolphin_island.v0001', mounted as '/maps/dolphin_island.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\dualgap_adaptive.v0014', mounted as '/maps/dualgap_adaptive.v0014/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\dual_gap_v5.6.v0001', mounted as '/maps/dual_gap_v5.6.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\dunes_of_arracis.v0005', mounted as '/maps/dunes_of_arracis.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\emerald_terraces.v0005', mounted as '/maps/emerald_terraces.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\eonnacia.v0035', mounted as '/maps/eonnacia.v0035/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\eye_of_the_storm_-_faf_version.v0002', mounted as '/maps/eye_of_the_storm_-_faf_version.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\faf_coop_operation_tha_atha_aez.v0016', mounted as '/maps/faf_coop_operation_tha_atha_aez.v0016/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\falcon_stone_river.v0004', mounted as '/maps/falcon_stone_river.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\festea_vii.v0011', mounted as '/maps/festea_vii.v0011/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\fields of great phoenix', mounted as '/maps/fields of great phoenix/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\floralis.v0003', mounted as '/maps/floralis.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\forbidden_pass_-_faf_version.v0004', mounted as '/maps/forbidden_pass_-_faf_version.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\forgotten facilities - 10x10.v0005', mounted as '/maps/forgotten facilities - 10x10.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\forgotten_facilities_10x10.v0011', mounted as '/maps/forgotten_facilities_10x10.v0011/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\forgotten_isles.v0003', mounted as '/maps/forgotten_isles.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\founder_isle.v0004', mounted as '/maps/founder_isle.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\frithen.v0004', mounted as '/maps/frithen.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\frozenfoort.v0010', mounted as '/maps/frozenfoort.v0010/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\funeral_plains.v0001', mounted as '/maps/funeral_plains.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\gateway_and_rose.v0002', mounted as '/maps/gateway_and_rose.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\help_me_building_tanks.v0001', mounted as '/maps/help_me_building_tanks.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\horizons.v0014', mounted as '/maps/horizons.v0014/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\hrungdaks canyon remake.v0001', mounted as '/maps/hrungdaks canyon remake.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\huracan.v0002', mounted as '/maps/huracan.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\jeffs_dolphin_pit', mounted as '/maps/jeffs_dolphin_pit/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\kappa.v0031', mounted as '/maps/kappa.v0031/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\known_path.v0006', mounted as '/maps/known_path.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\krakens_nest.v0020', mounted as '/maps/krakens_nest.v0020/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\lake arokh.v0004', mounted as '/maps/lake arokh.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\lake_zero_adaptive.v0008', mounted as '/maps/lake_zero_adaptive.v0008/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\lena_river.v0009', mounted as '/maps/lena_river.v0009/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\lost_archipelago.v0005', mounted as '/maps/lost_archipelago.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\lost_wisdom.v0002', mounted as '/maps/lost_wisdom.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\lush.v0001', mounted as '/maps/lush.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\madsea20x20.v0032', mounted as '/maps/madsea20x20.v0032/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\mangrove_delta.v0002', mounted as '/maps/mangrove_delta.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\mavys_marsh.v0006', mounted as '/maps/mavys_marsh.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\mentor.v0007', mounted as '/maps/mentor.v0007/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\mirage.v0003', mounted as '/maps/mirage.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\monaki.v0003', mounted as '/maps/monaki.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\moonlight.v0001', mounted as '/maps/moonlight.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa', mounted as '/maps/neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\nomadiah.v0001', mounted as '/maps/nomadiah.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\odda.v0007', mounted as '/maps/odda.v0007/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\open waters v2.v0001', mounted as '/maps/open waters v2.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\ophius.v0002', mounted as '/maps/ophius.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\osiris.v0006', mounted as '/maps/osiris.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\painted desert rebalanced', mounted as '/maps/painted desert rebalanced/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\paradisebay.v0007', mounted as '/maps/paradisebay.v0007/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\phenom spartiate v2', mounted as '/maps/phenom spartiate v2/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\planet_shmal_-_faf_version.v0001', mounted as '/maps/planet_shmal_-_faf_version.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\plateau_of_arracis.v0005', mounted as '/maps/plateau_of_arracis.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\plateau_of_arracis.v0006', mounted as '/maps/plateau_of_arracis.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\point of reach v4', mounted as '/maps/point of reach v4/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\polar_depression.v0003', mounted as '/maps/polar_depression.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\project_mesa_hd.v0004', mounted as '/maps/project_mesa_hd.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\project_situs_impactae.v0006', mounted as '/maps/project_situs_impactae.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\project_tabula.v0006', mounted as '/maps/project_tabula.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\regor_vi_highlands.v0006', mounted as '/maps/regor_vi_highlands.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\rotun.v0008', mounted as '/maps/rotun.v0008/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\rusting_iron_roundel.v0003', mounted as '/maps/rusting_iron_roundel.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\salembay.v0004', mounted as '/maps/salembay.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\sandstorm.v0003', mounted as '/maps/sandstorm.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\saskiya.v0005', mounted as '/maps/saskiya.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\scca_coop_a01.v0018', mounted as '/maps/scca_coop_a01.v0018/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\scca_coop_e01.v0023', mounted as '/maps/scca_coop_e01.v0023/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\scca_coop_e01.v0024', mounted as '/maps/scca_coop_e01.v0024/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\scca_coop_e05.v0024', mounted as '/maps/scca_coop_e05.v0024/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\scca_coop_e06.v0023', mounted as '/maps/scca_coop_e06.v0023/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\scmp_haz09.v0002', mounted as '/maps/scmp_haz09.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\selkie isle 5v5', mounted as '/maps/selkie isle 5v5/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\serenity_desert_small_-_faf_version.v0001', mounted as '/maps/serenity_desert_small_-_faf_version.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\serenity_reef_5v5.v0008', mounted as '/maps/serenity_reef_5v5.v0008/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\setons_clutch_-_faf_version.v0004', mounted as '/maps/setons_clutch_-_faf_version.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\sirgis', mounted as '/maps/sirgis/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\snowy_pass.v0001', mounted as '/maps/snowy_pass.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\stella maris 1v1.v0001', mounted as '/maps/stella maris 1v1.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\stryders_cgn.v0001', mounted as '/maps/stryders_cgn.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\sun_dragon_temple.v0005', mounted as '/maps/sun_dragon_temple.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\tamara_pass.v0003', mounted as '/maps/tamara_pass.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\termite_plain.v0003', mounted as '/maps/termite_plain.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\testing_range.v0001', mounted as '/maps/testing_range.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\the pyramid v2', mounted as '/maps/the pyramid v2/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\thedion.v0006', mounted as '/maps/thedion.v0006/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\theta_passage_5.v0001', mounted as '/maps/theta_passage_5.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\the_bermuda_locket_-_faf_version.v0001', mounted as '/maps/the_bermuda_locket_-_faf_version.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\the_crucible.v0004', mounted as '/maps/the_crucible.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\the_dark_heart_faf', mounted as '/maps/the_dark_heart_faf/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\the_ditch_-_faf_version.v0002', mounted as '/maps/the_ditch_-_faf_version.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\the_dolphin_pit.v0001', mounted as '/maps/the_dolphin_pit.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\the_drunken_beetles_dance.v0001', mounted as '/maps/the_drunken_beetles_dance.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\the_drunken_beetles_dance_-_faf_version.v0005', mounted as '/maps/the_drunken_beetles_dance_-_faf_version.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\torn_desert.v0020', mounted as '/maps/torn_desert.v0020/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\turtle_rocks.v0002', mounted as '/maps/turtle_rocks.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\twin rivers.v0001', mounted as '/maps/twin rivers.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\uef_testing_range.v0001', mounted as '/maps/uef_testing_range.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\virmire.v0002', mounted as '/maps/virmire.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\volcanoduel.v0001', mounted as '/maps/volcanoduel.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\volcano_beach.v0002', mounted as '/maps/volcano_beach.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\whispering_forests.v0004', mounted as '/maps/whispering_forests.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\white_fire_-_faf_version.v0002', mounted as '/maps/white_fire_-_faf_version.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\wildpath.v0002', mounted as '/maps/wildpath.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\windswept_crags.v0002', mounted as '/maps/windswept_crags.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\windy_swamp.v0021', mounted as '/maps/windy_swamp.v0021/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\wonder open 5v5 v3b.v0002', mounted as '/maps/wonder open 5v5 v3b.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\wonder open 6v6 v2', mounted as '/maps/wonder open 6v6 v2/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\wonder.v0004', mounted as '/maps/wonder.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\x6_1v1.v0002', mounted as '/maps/x6_1v1.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\xaplials.v0001', mounted as '/maps/xaplials.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\xaplials_flooded.v0001', mounted as '/maps/xaplials_flooded.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\xellaria.v0003', mounted as '/maps/xellaria.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\xenon_lake.v0002', mounted as '/maps/xenon_lake.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\xenon_sea.v0004', mounted as '/maps/xenon_sea.v0004/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\xmesa plains3v3', mounted as '/maps/xmesa plains3v3/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\yovery.v0002', mounted as '/maps/yovery.v0002/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\zerg_canyon.v0003', mounted as '/maps/zerg_canyon.v0003/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\zeta13.v0001', mounted as '/maps/zeta13.v0001/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\maps\zeuthea_valley.v0005', mounted as '/maps/zeuthea_valley.v0005/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\4k commander', mounted as '/mods/4k commander/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\4k commander\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/4k commander/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\4k extractors', mounted as '/mods/4k extractors/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\4k extractors\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/4k extractors/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\4sb', mounted as '/mods/4sb/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\acuhealth', mounted as '/mods/acuhealth/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\advanced selection info', mounted as '/mods/advanced selection info/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\advanced target priorities tweaked', mounted as '/mods/advanced target priorities tweaked/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\ase', mounted as '/mods/ase/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersarty', mounted as '/mods/calibersarty/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersarty\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/calibersarty/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersexp', mounted as '/mods/calibersexp/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersexp\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/calibersexp/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibershqicons', mounted as '/mods/calibershqicons/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibershqicons\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/calibershqicons/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersnavalicons', mounted as '/mods/calibersnavalicons/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersnavalicons\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/calibersnavalicons/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersnuke', mounted as '/mods/calibersnuke/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersnuke\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/calibersnuke/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersradar', mounted as '/mods/calibersradar/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\calibersradar\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/calibersradar/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\eas', mounted as '/mods/eas/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\ezr', mounted as '/mods/ezr/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\iel', mounted as '/mods/iel/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\instantassist', mounted as '/mods/instantassist/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\m27ai', mounted as '/mods/m27ai/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\m28ai', mounted as '/mods/m28ai/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\orv', mounted as '/mods/orv/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\penguins icon mod', mounted as '/mods/penguins icon mod/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\penguins icon mod\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/penguins icon mod/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\ranges', mounted as '/mods/ranges/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\redux acu icons', mounted as '/mods/redux acu icons/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\redux acu icons\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/redux acu icons/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\reui', mounted as '/mods/reui/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\reui.score', mounted as '/mods/reui.score/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\rfa', mounted as '/mods/rfa/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\selection cost ui', mounted as '/mods/selection cost ui/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\selectioninfo', mounted as '/mods/selectioninfo/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\sfix', mounted as '/mods/sfix/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\smartoc', mounted as '/mods/smartoc/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\strategicdefencerangepreview', mounted as '/mods/strategicdefencerangepreview/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\supremescoreboard', mounted as '/mods/supremescoreboard/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\supremescoreboard2', mounted as '/mods/supremescoreboard2/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\tis', mounted as '/mods/tis/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\umt', mounted as '/mods/umt/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\uniticons', mounted as '/mods/uniticons/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\uniticons\custom-strategic-icons', mounted as '/textures/ui/common/game/strategicicons/uniticons/'
+info: DISK: AddSearchPath: 'c:\users\james\documents\my games\gas powered games\supreme commander forged alliance\mods\zep_minimapzoom', mounted as '/mods/zep_minimapzoom/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\effects.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\env.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\etc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\loc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\lua.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\meshes.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\projectiles.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\textures.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\units.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\effects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\env.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\loc_us.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\meshes.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\mods.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\objects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\projectiles.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\props.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\skins.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\textures.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\gamedata\units.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\users\james\appdata\local\gas powered games\supreme commander forged alliance', mounted as '/preferences/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\movies', mounted as '/movies/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\sounds', mounted as '/sounds/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\maps', mounted as '/maps/'
+info: DISK: AddSearchPath: 'c:\program files (x86)\steam\steamapps\common\supreme commander forged alliance\fonts', mounted as '/fonts/'
+warning: Unknown DirectSound speaker configuration 8. Defaulting to Stereo.
+info: MD5 of global settings: d2a23d6464d3fd77956e7648c43b5077
+info: IsStreamingWaveBank("/sounds/aeonselect.xwb") => false
+debug: Wavebank prepared: 4c98838
+debug: SND: Loaded WaveBank 'aeonselect' at 4c98838
+info: IsStreamingWaveBank("/sounds/ambienttest.xwb") => false
+debug: Wavebank prepared: 4c98968
+debug: SND: Loaded WaveBank 'ambienttest' at 4c98968
+info: IsStreamingWaveBank("/sounds/cybranselect.xwb") => false
+debug: Wavebank prepared: 4c98a98
+debug: SND: Loaded WaveBank 'cybranselect' at 4c98a98
+info: IsStreamingWaveBank("/sounds/explosions.xwb") => false
+debug: Wavebank prepared: 4c98bc8
+debug: SND: Loaded WaveBank 'explosions' at 4c98bc8
+info: IsStreamingWaveBank("/sounds/explosionsstream.xwb") => true
+debug: SND: Loaded WaveBank 'explosionsstream' at 4c98cf8
+info: IsStreamingWaveBank("/sounds/fmv_bg.xwb") => true
+debug: SND: Loaded WaveBank 'fmv_bg' at 24fe150
+info: IsStreamingWaveBank("/sounds/impacts.xwb") => false
+debug: Wavebank prepared: 24fe2e8
+debug: SND: Loaded WaveBank 'impacts' at 24fe2e8
+info: IsStreamingWaveBank("/sounds/interface.xwb") => false
+debug: Wavebank prepared: 24fe418
+debug: SND: Loaded WaveBank 'interface' at 24fe418
+info: IsStreamingWaveBank("/sounds/music.xwb") => true
+debug: SND: Loaded WaveBank 'music' at 24fe548
+info: IsStreamingWaveBank("/sounds/op_briefing.xwb") => true
+debug: SND: Loaded WaveBank 'op_briefing' at 24fe6a8
+info: IsStreamingWaveBank("/sounds/seraphimselect.xwb") => false
+debug: Wavebank prepared: 24fe840
+debug: SND: Loaded WaveBank 'seraphimselect' at 24fe840
+info: IsStreamingWaveBank("/sounds/uaa.xwb") => false
+debug: Wavebank prepared: 24fe970
+debug: SND: Loaded WaveBank 'uaa' at 24fe970
+info: IsStreamingWaveBank("/sounds/uaadestroy.xwb") => false
+debug: Wavebank prepared: 24feaa0
+debug: SND: Loaded WaveBank 'uaadestroy' at 24feaa0
+info: IsStreamingWaveBank("/sounds/uaaweapon.xwb") => false
+debug: Wavebank prepared: 24febd0
+debug: SND: Loaded WaveBank 'uaaweapon' at 24febd0
+info: IsStreamingWaveBank("/sounds/uab.xwb") => false
+debug: Wavebank prepared: 24fed00
+debug: SND: Loaded WaveBank 'uab' at 24fed00
+info: IsStreamingWaveBank("/sounds/ual.xwb") => false
+debug: Wavebank prepared: 24fee30
+debug: SND: Loaded WaveBank 'ual' at 24fee30
+info: IsStreamingWaveBank("/sounds/ualdestroy.xwb") => false
+debug: Wavebank prepared: 4c9bee0
+debug: SND: Loaded WaveBank 'ualdestroy' at 4c9bee0
+info: IsStreamingWaveBank("/sounds/ualweapon.xwb") => false
+debug: Wavebank prepared: 4c9c010
+debug: SND: Loaded WaveBank 'ualweapon' at 4c9c010
+info: IsStreamingWaveBank("/sounds/uas.xwb") => false
+debug: Wavebank prepared: 4c9c140
+debug: SND: Loaded WaveBank 'uas' at 4c9c140
+info: IsStreamingWaveBank("/sounds/uasdestroy.xwb") => true
+debug: SND: Loaded WaveBank 'uasdestroy' at 4c9c270
+info: IsStreamingWaveBank("/sounds/uasweapon.xwb") => false
+debug: Wavebank prepared: 4c9d3d8
+debug: SND: Loaded WaveBank 'uasweapon' at 4c9d3d8
+info: IsStreamingWaveBank("/sounds/uea.xwb") => false
+debug: Wavebank prepared: 4c9d508
+debug: SND: Loaded WaveBank 'uea' at 4c9d508
+info: IsStreamingWaveBank("/sounds/ueadestroy.xwb") => false
+debug: Wavebank prepared: 4c9dc78
+debug: SND: Loaded WaveBank 'ueadestroy' at 4c9dc78
+info: IsStreamingWaveBank("/sounds/ueaweapon.xwb") => false
+debug: Wavebank prepared: 4c9dee8
+debug: SND: Loaded WaveBank 'ueaweapon' at 4c9dee8
+info: IsStreamingWaveBank("/sounds/ueb.xwb") => false
+debug: Wavebank prepared: 4c9e020
+debug: SND: Loaded WaveBank 'ueb' at 4c9e020
+info: IsStreamingWaveBank("/sounds/uefselect.xwb") => false
+debug: Wavebank prepared: 4c9d8d0
+debug: SND: Loaded WaveBank 'uefselect' at 4c9d8d0
+info: IsStreamingWaveBank("/sounds/uel.xwb") => false
+debug: Wavebank prepared: 4c9e290
+debug: SND: Loaded WaveBank 'uel' at 4c9e290
+info: IsStreamingWaveBank("/sounds/ueldestroy.xwb") => false
+debug: Wavebank prepared: 4c9da08
+debug: SND: Loaded WaveBank 'ueldestroy' at 4c9da08
+info: IsStreamingWaveBank("/sounds/uelweapon.xwb") => false
+debug: Wavebank prepared: 4c9e3c8
+debug: SND: Loaded WaveBank 'uelweapon' at 4c9e3c8
+info: IsStreamingWaveBank("/sounds/ues.xwb") => false
+debug: Wavebank prepared: 4c9ddb0
+debug: SND: Loaded WaveBank 'ues' at 4c9ddb0
+info: IsStreamingWaveBank("/sounds/uesdestroy.xwb") => true
+debug: SND: Loaded WaveBank 'uesdestroy' at 4c9e640
+info: IsStreamingWaveBank("/sounds/uesweapon.xwb") => false
+debug: Wavebank prepared: 4c9e158
+debug: SND: Loaded WaveBank 'uesweapon' at 4c9e158
+info: IsStreamingWaveBank("/sounds/unitrumble.xwb") => false
+debug: Wavebank prepared: 4c9e500
+debug: SND: Loaded WaveBank 'unitrumble' at 4c9e500
+info: IsStreamingWaveBank("/sounds/unitsglobal.xwb") => false
+debug: Wavebank prepared: 4c9db40
+debug: SND: Loaded WaveBank 'unitsglobal' at 4c9db40
+info: IsStreamingWaveBank("/sounds/ura.xwb") => false
+debug: Wavebank prepared: 4c9d660
+debug: SND: Loaded WaveBank 'ura' at 4c9d660
+info: IsStreamingWaveBank("/sounds/uradestroy.xwb") => false
+debug: Wavebank prepared: 4c9d798
+debug: SND: Loaded WaveBank 'uradestroy' at 4c9d798
+info: IsStreamingWaveBank("/sounds/uraweapon.xwb") => false
+debug: Wavebank prepared: 4ca1510
+debug: SND: Loaded WaveBank 'uraweapon' at 4ca1510
+info: IsStreamingWaveBank("/sounds/urb.xwb") => false
+debug: Wavebank prepared: 4c9fde8
+debug: SND: Loaded WaveBank 'urb' at 4c9fde8
+info: IsStreamingWaveBank("/sounds/url.xwb") => false
+debug: Wavebank prepared: 4ca1030
+debug: SND: Loaded WaveBank 'url' at 4ca1030
+info: IsStreamingWaveBank("/sounds/urldestroy.xwb") => false
+debug: Wavebank prepared: 4c9fcb0
+debug: SND: Loaded WaveBank 'urldestroy' at 4c9fcb0
+info: IsStreamingWaveBank("/sounds/urlweapon.xwb") => false
+debug: Wavebank prepared: 4ca1648
+debug: SND: Loaded WaveBank 'urlweapon' at 4ca1648
+info: IsStreamingWaveBank("/sounds/urs.xwb") => false
+debug: Wavebank prepared: 4c9f7d0
+debug: SND: Loaded WaveBank 'urs' at 4c9f7d0
+info: IsStreamingWaveBank("/sounds/ursdestroy.xwb") => true
+debug: SND: Loaded WaveBank 'ursdestroy' at 4ca17b0
+info: IsStreamingWaveBank("/sounds/ursstream.xwb") => true
+debug: SND: Loaded WaveBank 'ursstream' at 4ca2950
+info: IsStreamingWaveBank("/sounds/ursweapon.xwb") => false
+debug: Wavebank prepared: 4ca12a0
+debug: SND: Loaded WaveBank 'ursweapon' at 4ca12a0
+info: IsStreamingWaveBank("/sounds/xaa_weapon.xwb") => false
+debug: Wavebank prepared: 4ca0c88
+debug: SND: Loaded WaveBank 'xaa_weapon' at 4ca0c88
+info: IsStreamingWaveBank("/sounds/xab.xwb") => false
+debug: Wavebank prepared: 4ca0dc0
+debug: SND: Loaded WaveBank 'xab' at 4ca0dc0
+info: IsStreamingWaveBank("/sounds/xal.xwb") => false
+debug: Wavebank prepared: 4c9ff20
+debug: SND: Loaded WaveBank 'xal' at 4c9ff20
+info: IsStreamingWaveBank("/sounds/xal_weapon.xwb") => false
+debug: Wavebank prepared: 4ca0670
+debug: SND: Loaded WaveBank 'xal_weapon' at 4ca0670
+info: IsStreamingWaveBank("/sounds/xas.xwb") => false
+debug: Wavebank prepared: 4c9f908
+debug: SND: Loaded WaveBank 'xas' at 4c9f908
+info: IsStreamingWaveBank("/sounds/xas_weapons.xwb") => false
+debug: Wavebank prepared: 4ca1168
+debug: SND: Loaded WaveBank 'xas_weapons' at 4ca1168
+info: IsStreamingWaveBank("/sounds/xea.xwb") => false
+debug: Wavebank prepared: 4ca08e0
+debug: SND: Loaded WaveBank 'xea' at 4ca08e0
+info: IsStreamingWaveBank("/sounds/xea_weapons.xwb") => false
+debug: Wavebank prepared: 4c9fa40
+debug: SND: Loaded WaveBank 'xea_weapons' at 4c9fa40
+info: IsStreamingWaveBank("/sounds/xeb.xwb") => false
+debug: Wavebank prepared: 4ca13d8
+debug: SND: Loaded WaveBank 'xeb' at 4ca13d8
+info: IsStreamingWaveBank("/sounds/xel.xwb") => false
+debug: Wavebank prepared: 4ca0058
+debug: SND: Loaded WaveBank 'xel' at 4ca0058
+info: IsStreamingWaveBank("/sounds/xel_weapons.xwb") => false
+debug: Wavebank prepared: 4c9fb78
+debug: SND: Loaded WaveBank 'xel_weapons' at 4c9fb78
+info: IsStreamingWaveBank("/sounds/xes.xwb") => false
+debug: Wavebank prepared: 4ca0190
+debug: SND: Loaded WaveBank 'xes' at 4ca0190
+info: IsStreamingWaveBank("/sounds/xes_destroy.xwb") => true
+debug: SND: Loaded WaveBank 'xes_destroy' at 4ca3af0
+info: IsStreamingWaveBank("/sounds/xes_weapons.xwb") => false
+debug: Wavebank prepared: 4ca02c8
+debug: SND: Loaded WaveBank 'xes_weapons' at 4ca02c8
+info: IsStreamingWaveBank("/sounds/xra.xwb") => false
+debug: Wavebank prepared: 4ca0ef8
+debug: SND: Loaded WaveBank 'xra' at 4ca0ef8
+info: IsStreamingWaveBank("/sounds/xra_weapon.xwb") => false
+debug: Wavebank prepared: 4ca0400
+debug: SND: Loaded WaveBank 'xra_weapon' at 4ca0400
+info: IsStreamingWaveBank("/sounds/xrb.xwb") => false
+debug: Wavebank prepared: 4ca0538
+debug: SND: Loaded WaveBank 'xrb' at 4ca0538
+info: IsStreamingWaveBank("/sounds/xrl.xwb") => false
+debug: Wavebank prepared: 4ca07a8
+debug: SND: Loaded WaveBank 'xrl' at 4ca07a8
+info: IsStreamingWaveBank("/sounds/xrl_stream.xwb") => true
+debug: SND: Loaded WaveBank 'xrl_stream' at 4ca4c90
+info: IsStreamingWaveBank("/sounds/xrl_weapon.xwb") => false
+debug: Wavebank prepared: 4ca0a18
+debug: SND: Loaded WaveBank 'xrl_weapon' at 4ca0a18
+info: IsStreamingWaveBank("/sounds/xrs.xwb") => false
+debug: Wavebank prepared: 4ca0b50
+debug: SND: Loaded WaveBank 'xrs' at 4ca0b50
+info: IsStreamingWaveBank("/sounds/xrs_weapon.xwb") => false
+debug: Wavebank prepared: 4ca6e30
+debug: SND: Loaded WaveBank 'xrs_weapon' at 4ca6e30
+info: IsStreamingWaveBank("/sounds/xsa.xwb") => false
+debug: Wavebank prepared: 4ca6f68
+debug: SND: Loaded WaveBank 'xsa' at 4ca6f68
+info: IsStreamingWaveBank("/sounds/xsa_destroy.xwb") => false
+debug: Wavebank prepared: 4ca6950
+debug: SND: Loaded WaveBank 'xsa_destroy' at 4ca6950
+info: IsStreamingWaveBank("/sounds/xsa_weapon.xwb") => false
+debug: Wavebank prepared: 4ca6cf8
+debug: SND: Loaded WaveBank 'xsa_weapon' at 4ca6cf8
+info: IsStreamingWaveBank("/sounds/xsb.xwb") => false
+debug: Wavebank prepared: 4ca76b8
+debug: SND: Loaded WaveBank 'xsb' at 4ca76b8
+info: IsStreamingWaveBank("/sounds/xsb_weapon.xwb") => false
+debug: Wavebank prepared: 4ca6200
+debug: SND: Loaded WaveBank 'xsb_weapon' at 4ca6200
+info: IsStreamingWaveBank("/sounds/xsl.xwb") => false
+debug: Wavebank prepared: 4ca6338
+debug: SND: Loaded WaveBank 'xsl' at 4ca6338
+info: IsStreamingWaveBank("/sounds/xsl_destroy.xwb") => false
+debug: Wavebank prepared: 4ca7a60
+debug: SND: Loaded WaveBank 'xsl_destroy' at 4ca7a60
+info: IsStreamingWaveBank("/sounds/xsl_weapon.xwb") => false
+debug: Wavebank prepared: 4ca6bc0
+debug: SND: Loaded WaveBank 'xsl_weapon' at 4ca6bc0
+info: IsStreamingWaveBank("/sounds/xss.xwb") => false
+debug: Wavebank prepared: 4ca7b98
+debug: SND: Loaded WaveBank 'xss' at 4ca7b98
+info: IsStreamingWaveBank("/sounds/xss_destroy.xwb") => true
+debug: SND: Loaded WaveBank 'xss_destroy' at 4ca7e38
+info: IsStreamingWaveBank("/sounds/xss_weapon.xwb") => false
+debug: Wavebank prepared: 4ca7580
+debug: SND: Loaded WaveBank 'xss_weapon' at 4ca7580
+debug: SND: Loaded SoundBank 'ambienttest'
+debug: SND: Loaded SoundBank 'explosions'
+debug: SND: Loaded SoundBank 'fmv_bg'
+debug: SND: Loaded SoundBank 'impacts'
+debug: SND: Loaded SoundBank 'interface'
+debug: SND: Loaded SoundBank 'music'
+debug: SND: Loaded SoundBank 'op_briefing'
+debug: SND: Loaded SoundBank 'seraphimselect'
+debug: SND: Loaded SoundBank 'uaa'
+debug: SND: Loaded SoundBank 'uaadestroy'
+debug: SND: Loaded SoundBank 'uaaweapon'
+debug: SND: Loaded SoundBank 'uab'
+debug: SND: Loaded SoundBank 'ual'
+debug: SND: Loaded SoundBank 'ualdestroy'
+debug: SND: Loaded SoundBank 'ualweapon'
+debug: SND: Loaded SoundBank 'uas'
+debug: SND: Loaded SoundBank 'uasdestroy'
+debug: SND: Loaded SoundBank 'uasweapon'
+debug: SND: Loaded SoundBank 'uea'
+debug: SND: Loaded SoundBank 'ueadestroy'
+debug: SND: Loaded SoundBank 'ueaweapon'
+debug: SND: Loaded SoundBank 'ueb'
+debug: SND: Loaded SoundBank 'uel'
+debug: SND: Loaded SoundBank 'ueldestroy'
+debug: SND: Loaded SoundBank 'uelweapon'
+debug: SND: Loaded SoundBank 'ues'
+debug: SND: Loaded SoundBank 'uesdestroy'
+debug: SND: Loaded SoundBank 'uesweapon'
+debug: SND: Loaded SoundBank 'unitrumble'
+debug: SND: Loaded SoundBank 'unitsglobal'
+debug: SND: Loaded SoundBank 'ura'
+debug: SND: Loaded SoundBank 'uradestroy'
+debug: SND: Loaded SoundBank 'uraweapon'
+debug: SND: Loaded SoundBank 'urb'
+debug: SND: Loaded SoundBank 'url'
+debug: SND: Loaded SoundBank 'urldestroy'
+debug: SND: Loaded SoundBank 'urlweapon'
+debug: SND: Loaded SoundBank 'urs'
+debug: SND: Loaded SoundBank 'ursdestroy'
+debug: SND: Loaded SoundBank 'ursstream'
+debug: SND: Loaded SoundBank 'ursweapon'
+debug: SND: Loaded SoundBank 'xaa'
+debug: SND: Loaded SoundBank 'xaa_weapon'
+debug: SND: Loaded SoundBank 'xab'
+debug: SND: Loaded SoundBank 'xal'
+debug: SND: Loaded SoundBank 'xal_weapon'
+debug: SND: Loaded SoundBank 'xas'
+debug: SND: Loaded SoundBank 'xas_weapon'
+debug: SND: Loaded SoundBank 'xca'
+debug: SND: Loaded SoundBank 'xcb'
+debug: SND: Loaded SoundBank 'xcl'
+debug: SND: Loaded SoundBank 'xcs'
+debug: SND: Loaded SoundBank 'xea'
+debug: SND: Loaded SoundBank 'xea_weapon'
+debug: SND: Loaded SoundBank 'xeb'
+debug: SND: Loaded SoundBank 'xel'
+debug: SND: Loaded SoundBank 'xel_weapons'
+debug: SND: Loaded SoundBank 'xes'
+debug: SND: Loaded SoundBank 'xes_destroy'
+debug: SND: Loaded SoundBank 'xes_weapons'
+debug: SND: Loaded SoundBank 'xra'
+debug: SND: Loaded SoundBank 'xra_weapon'
+debug: SND: Loaded SoundBank 'xrb'
+debug: SND: Loaded SoundBank 'xrl'
+debug: SND: Loaded SoundBank 'xrl_destroy'
+debug: SND: Loaded SoundBank 'xrl_stream'
+debug: SND: Loaded SoundBank 'xrl_weapon'
+debug: SND: Loaded SoundBank 'xrs'
+debug: SND: Loaded SoundBank 'xrs_weapon'
+debug: SND: Loaded SoundBank 'xsa'
+debug: SND: Loaded SoundBank 'xsa_destroy'
+debug: SND: Loaded SoundBank 'xsa_weapon'
+debug: SND: Loaded SoundBank 'xsb'
+debug: SND: Loaded SoundBank 'xsb_weapon'
+debug: SND: Loaded SoundBank 'xsl'
+debug: SND: Loaded SoundBank 'xsl_destroy'
+debug: SND: Loaded SoundBank 'xsl_weapon'
+debug: SND: Loaded SoundBank 'xss'
+debug: SND: Loaded SoundBank 'xss_destroy'
+debug: SND: Loaded SoundBank 'xss_weapon'
+debug: MEM: 0 bytes SND
+info: MD5 of global settings: d2a23d6464d3fd77956e7648c43b5077
+info: IsStreamingWaveBank("/sounds/voice/us/briefings.xwb") => true
+debug: SND: Loaded WaveBank 'briefings' at 4cefca8
+info: IsStreamingWaveBank("/sounds/voice/us/seraphim_language.xwb") => true
+debug: SND: Loaded WaveBank 'seraphim_language' at 4cf0e10
+info: IsStreamingWaveBank("/sounds/voice/us/x01_vo.xwb") => true
+debug: SND: Loaded WaveBank 'x01_vo' at 4cf1f78
+info: IsStreamingWaveBank("/sounds/voice/us/x02_vo.xwb") => true
+debug: SND: Loaded WaveBank 'x02_vo' at 4cf36a8
+info: IsStreamingWaveBank("/sounds/voice/us/x03_vo.xwb") => true
+debug: SND: Loaded WaveBank 'x03_vo' at 4cf3f18
+info: IsStreamingWaveBank("/sounds/voice/us/x04_vo.xwb") => true
+debug: SND: Loaded WaveBank 'x04_vo' at 4cf3978
+info: IsStreamingWaveBank("/sounds/voice/us/x05_vo.xwb") => true
+debug: SND: Loaded WaveBank 'x05_vo' at 4cf3810
+info: IsStreamingWaveBank("/sounds/voice/us/x06_vo.xwb") => true
+debug: SND: Loaded WaveBank 'x06_vo' at 4cf3c48
+info: IsStreamingWaveBank("/sounds/voice/us/x1t_vo.xwb") => true
+debug: SND: Loaded WaveBank 'x1t_vo' at 4cf33d8
+info: IsStreamingWaveBank("/sounds/voice/us/x_fmv.xwb") => true
+debug: SND: Loaded WaveBank 'x_fmv' at 4cf3ae0
+info: IsStreamingWaveBank("/sounds/voice/us/xgg.xwb") => true
+debug: SND: Loaded WaveBank 'xgg' at 4cf3db0
+debug: SND: Loaded SoundBank 'briefings'
+debug: SND: Loaded SoundBank 'x01_vo'
+debug: SND: Loaded SoundBank 'x02_vo'
+debug: SND: Loaded SoundBank 'x03_vo'
+debug: SND: Loaded SoundBank 'x04_vo'
+debug: SND: Loaded SoundBank 'x05_vo'
+debug: SND: Loaded SoundBank 'x06_vo'
+debug: SND: Loaded SoundBank 'x1t_vo'
+debug: SND: Loaded SoundBank 'x_fmv'
+debug: SND: Loaded SoundBank 'xgg'
+debug: MEM: -796091502 bytes SND
+info: MD5 of global settings: d2a23d6464d3fd77956e7648c43b5077
+debug: MEM: -796091502 bytes SND
+debug: Lua user environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: /savereplay
+info: REPLAY ID: 28155934
+info: adding font file /fonts/arial.ttf
+info: adding font file /fonts/arialbd.ttf
+info: adding font file /fonts/arialbi.ttf
+info: adding font file /fonts/ariali.ttf
+info: adding font file /fonts/arialn.ttf
+info: adding font file /fonts/arialnb.ttf
+info: adding font file /fonts/arialnbi.ttf
+info: adding font file /fonts/arialni.ttf
+info: adding font file /fonts/ariblk.ttf
+info: adding font file /fonts/arlrdbd.ttf
+info: adding font file /fonts/butterbe.ttf
+info: adding font file /fonts/vdub.ttf
+info: adding font file /fonts/wintermu.ttf
+info: adding font file /fonts/zeroes_3.ttf
+info: Compiled shader: /effects/cartographic.fx
+info: Compiled shader: /effects/frame.fx
+info: Compiled shader: /effects/mesh.fx
+info: Compiled shader: /effects/particle.fx
+info: Compiled shader: /effects/primbatcher.fx
+info: Compiled shader: /effects/range.fx
+info: Compiled shader: /effects/sky.fx
+info: Compiled shader: /effects/terrain.fx
+info: Compiled shader: /effects/ui.fx
+info: Compiled shader: /effects/vision.fx
+info: Compiled shader: /effects/water2.fx
+info: SHADERS COMPILED
+debug: Wavebank prepared: 4c98cf8
+debug: Wavebank prepared: 24fe150
+debug: Wavebank prepared: 24fe548
+debug: Wavebank prepared: 24fe6a8
+debug: Wavebank prepared: 4c9c270
+debug: Wavebank prepared: 4c9e640
+debug: Wavebank prepared: 4ca17b0
+debug: Wavebank prepared: 4ca2950
+debug: Wavebank prepared: 4ca3af0
+debug: Wavebank prepared: 4ca4c90
+debug: Wavebank prepared: 4ca7e38
+debug: Wavebank prepared: 4cefca8
+debug: Wavebank prepared: 4cf0e10
+debug: Wavebank prepared: 4cf36a8
+debug: Wavebank prepared: 4cf3f18
+debug: Wavebank prepared: 4cf3978
+debug: Wavebank prepared: 4cf3810
+debug: Wavebank prepared: 4cf3c48
+debug: Wavebank prepared: 4cf33d8
+debug: Wavebank prepared: 4cf3ae0
+info: GPGNET: entering idle state.
+debug: Wavebank prepared: 4cf1f78
+debug: Wavebank prepared: 4cf3db0
+info: CreateLobby	UDP	60753	Jefferyism	561621
+info: /players
+info: GPGNET: setting nat handler to 0x11a02004
+info: LOBBY: Game port 60753[UDP] opened.
+info: /players
+info: /gameoptions
+info: LOBBY: starting with local uid of 561621 [Jefferyism]
+info: GPGNET: entering lobby state.
+info: HostGame	GPGNetGame	/maps/neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa/neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa_scenario.lua	nil
+info: /team
+info: /startspot
+info: /deviation
+info: /mean
+info: /numgames
+info: /division
+info: /subdivision
+info: /clan
+debug: GpgNetSend	LaunchStatus	Hosting
+info: Starting background task "Map loader /maps/neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa/neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa.scmap"
+info: Background task "Map loader /maps/neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa/neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa.scmap" running.
+debug: GpgNetSend	LaunchStatus	Missing local peers
+info: Active game mods for blueprint loading:
+info: Blueprints Loading... '*.bp' files
+info: Blueprints Loading: original files from /effects directory
+info: Blueprints Loading: original files from /env directory
+info: Blueprints Loading: original files from /meshes directory
+info: Blueprints Loading: original files from /projectiles directory
+info: Blueprints Loading: original files from /props directory
+info: Blueprints Loading: original files from /units directory
+info: Blueprints Extracting mesh...
+info: Blueprints Modding...
+warning: Blueprints.lua - Unable to load icons from mod 'Calibers HQ icons' with uuid 'Cal-Mod-3563-2548'. Please inform the author: Caliber
+warning: ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(323): access to nonexistent global variable "UnitIconAssignments"
+warning: stack traceback:
+warning:         [C]: in function `error'
+warning:         ...ata\faforever\gamedata\lua.nx2\lua\system\config.lua(58): in function <...ata\faforever\gamedata\lua.nx2\lua\system\config.lua:57>
+warning:         ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(323): in function <...faforever\gamedata\lua.nx2\lua\system\blueprints.lua:319>
+warning:         [C]: ?
+warning:         ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(318): in function <...faforever\gamedata\lua.nx2\lua\system\blueprints.lua:300>
+warning:         ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(1165): in function `PostModBlueprints'
+warning:         ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(1287): in function `LoadBlueprints'
+warning:         ...gramdata\faforever\gamedata\lua.nx2\lua\ruleinit.lua(33): in main chunk
+debug: Blueprints.lua - Found (24) scripted icon assignments in Calibers HQ icons by Caliber.
+warning: Blueprints.lua - Unable to load icons from mod 'Calibers HQ icons' with uuid 'Cal-Mod-3563-2548'. Please inform the author: Caliber
+warning: ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(356): access to nonexistent global variable "UnitIconAssignments"
+warning: stack traceback:
+warning:         [C]: in function `error'
+warning:         ...ata\faforever\gamedata\lua.nx2\lua\system\config.lua(58): in function <...ata\faforever\gamedata\lua.nx2\lua\system\config.lua:57>
+warning:         ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(356): in function <...faforever\gamedata\lua.nx2\lua\system\blueprints.lua:336>
+warning:         [C]: ?
+warning:         ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(335): in function <...faforever\gamedata\lua.nx2\lua\system\blueprints.lua:300>
+warning:         ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(1165): in function `PostModBlueprints'
+warning:         ...faforever\gamedata\lua.nx2\lua\system\blueprints.lua(1287): in function `LoadBlueprints'
+warning:         ...gramdata\faforever\gamedata\lua.nx2\lua\ruleinit.lua(33): in main chunk
+debug: Blueprints.lua - Found (16) manual icon assignments in Calibers 4k Mass Extractor Icons by Caliber.
+debug: Blueprints.lua - Found (8) scripted icon assignments in Calibers Nuke Icons by Caliber.
+debug: Blueprints.lua - Found (12) manual icon assignments in Calibers Radar Icons by Caliber.
+debug: Blueprints.lua - Found (4) scripted icon assignments in Calibers Naval Icons by Caliber.
+debug: Blueprints.lua - Found (6) manual icon assignments in Calibers Naval Icons by Caliber.
+debug: Blueprints.lua - Found (18) manual icon assignments in Calibers Experimental Icons by Caliber.
+debug: Blueprints.lua - Found (4) scripted icon assignments in Calibers T3 Artillery Icons by Caliber.
+debug: Blueprints.lua - Found (3) manual icon assignments in Calibers T3 Artillery Icons by Caliber.
+debug: Blueprints.lua - Found (9) scripted icon assignments in Penguin's Icon Mod by Emperor_Penguin.
+debug: Blueprints.lua - Found (29) scripted icon assignments in Redux ACU Icons by macdeffy.
+debug: Blueprints.lua - Found (4) manual icon assignments in Redux ACU Icons by macdeffy.
+info: Blueprints Loading... completed: 606 original, 0 modded, and 69 preset units
+info: Blueprints Loading... completed: 395 original and 0 modded projectiles
+info: Blueprints Registering...
+debug: GpgNetSend	LaunchStatus	Missing local peers
+debug: GpgNetSend	LaunchStatus	Missing local peers
+debug: MEM: -9797722 bytes RULE
+debug: Lua session environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: /savereplay
+info: REPLAY ID: 28155934
+info: Active mods in session:
+info:         "Selection Cost UI"             v09 (2018eaac-e8ed-11e4-b02c-1681e6b44c9)  by Eternal-
+info:         "Redux ACU Icons"               v01 (redux-acu-icons-01)                   by macdeffy
+info:         "Advanced Selection Extension"  v03 (advanced-selection-extension-v03)     by 4z0t, Nomander
+info:         "ZeP_MiniMapZoom"               v02 (5F593E02-FEF3-487C-916F-D6020903054B) by Ze_PilOt
+info:         "Ranges"                        v11 (71a26460-ec4e-11ea-adc1-0242ac120003) by Myxir, Anihilnine, BlackYps, Prophet
+info:         "UI mod tools"                  v13 (ui-mod-tools-4z0t-v13)                by 4z0t
+info:         "Calibers Radar Icons"          v03 (11711-227933-99199_44747)             by Caliber
+info:         "Engineer Alt Selection"        v01 (engineer-alt-selection-v01)           by 4z0t
+info:         "ReUI"                          v08 (reui-1.4.0)                           by 4z0t
+info:         "TeamInfo Share"                v11 (teaminfo-share-v11)                   by 4z0t
+info:         "Advanced Target Priorities Tweaked" v06 (6b38a7e2-4370-4437-8d48-0743616e4e20) by Strogo, Nomander
+info:         "ACU HP Monitor"                v01 (com.senior.acu.hp.monitor)            by NITROFIX
+info:         "Calibers Naval Icons"          v06 (11999-25512-33663_95519)              by Caliber
+info:         "Selection Fix"                 v03 (selection-fix-v03)                    by 4z0t
+info:         "Calibers Experimental Icons"   v18 (Cal-Exp-1237)                         by Caliber
+info:         "Idle Engineers Light"          v12 (idle-engineers-light-v12)             by 4z0t
+info:         "Instant Assist"                v03 (instant-assist-1.1.1)                 by 4z0t
+info:         "Calibers Nuke Icons"           v02 (Cal.Nuke.1234)                        by Caliber
+info:         "ReUI.Score"                    v05 (reui-score-1.2.4)                     by 4z0t, HotCheese
+info:         "Calibers T3 Artillery Icons"   v02 (11711-227933-99199_88899)             by Caliber
+info:         "Selection Info"                v05 (selection-info-v05)                   by Nuggets
+info:         "Calibers 4k Mass Extractor Icons" v02 (5677177745)                           by Caliber
+info:         "Optimized Reclaim View"        v03 (optimized-reclaim-view-v03)           by 4z0t
+info:         "EzReclaim"                     v03 (EzReclaim-4z0t-v03)                   by 4z0t
+info:         "4z0t's ScoreBoard"             v15 (4z0ts-scoreboard-v15)                 by 4z0t
+info:         "Penguin's Icon Mod"            v02 (3ccc4eca-0cb1-11ec-ac65-a37599393411-02) by Emperor_Penguin
+info:         "Rings For All"                 v07 (rings-for-all-v1.0.0)                 by 4z0t, Nomander
+info:         "Smart OC"                      v01 (smart-oc-1.0.0)                       by 4z0t
+info:         "Calibers HQ icons"             v05 (Cal-Mod-3563-2548)                    by Caliber
+info: Hooked /lua/ui/game/reclaim.lua with /mods/selection cost ui/hook/lua/ui/game/reclaim.lua
+info: Hooked /lua/ui/game/reclaim.lua with /mods/orv/hook/lua/ui/game/reclaim.lua
+info: Hooked /lua/ui/game/reclaim.lua with /mods/ezr/hook/lua/ui/game/reclaim.lua
+info: Supreme Commander: Forged Alliance Lua version 3841 at FAF (f643861f1a37c4f7d72d66582d7cd495c442a515)
+debug: MEM: -5247026 bytes STIMap
+debug: MEM: -5247026 bytes LoadTexturing
+debug: MEM: -5247026 bytes WaterMask
+debug: MEM: -12252683 bytes TERRAIN
+info: Background task "Map loader /maps/neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa/neroxis_map_generator_1.21.2_d3qnifsd6mpv6_ayfa.scmap" finished.
+debug: GpgNetSend	LaunchStatus	Missing local peers
+info: ConnectToPeer	127.0.0.1:49701	Sem4ik	345384
+info: NET: using deflate compression for sends to gen-webserver.internal:49701.
+info: LOBBY: Adding peer "Sem4ik" [gen-webserver.internal:49701, uid=345384]
+info: ConnectToPeer	127.0.0.1:49702	wilson_	421973
+info: NET: using deflate compression for sends to gen-webserver.internal:49702.
+info: LOBBY: Adding peer "wilson_" [gen-webserver.internal:49702, uid=421973]
+debug: GpgNetSend	LaunchStatus	Missing local peers
+info: ConnectToPeer	127.0.0.1:63820	dBerserkerb	558557
+info: NET: using deflate compression for sends to gen-webserver.internal:63820.
+info: LOBBY: Adding peer "dBerserkerb" [gen-webserver.internal:63820, uid=558557]
+debug: GpgNetSend	LaunchStatus	Missing local peers
+info: NET: using deflate compression for receives from gen-webserver.internal:63820
+info: LOBBY: connection to "dBerserkerb" [gen-webserver.internal:63820, uid=558557] made, status=Pending.
+info: NET: using deflate compression for receives from gen-webserver.internal:49701
+info: LOBBY: connection to "Sem4ik" [gen-webserver.internal:49701, uid=345384] made, status=Pending.
+info: LOBBY: Got join (name="Sem4ik", uid=345384) from gen-webserver.internal:49701
+info: LOBBY: Got join (name="dBerserkerb", uid=558557) from gen-webserver.internal:63820
+debug: Received data of type AddPlayer from 345384 (Sem4ik)
+debug: GpgNetSend	PlayerOption	345384	Team	3
+debug: GpgNetSend	PlayerOption	345384	Army	1
+debug: GpgNetSend	PlayerOption	345384	StartSpot	2
+debug: GpgNetSend	PlayerOption	345384	Faction	1
+debug: GpgNetSend	PlayerOption	561621	Team	2
+debug: GpgNetSend	PlayerOption	561621	Army	2
+debug: GpgNetSend	PlayerOption	561621	StartSpot	5
+debug: GpgNetSend	PlayerOption	561621	Faction	1
+debug: Received data of type UpdateLaunchStatus from 345384 (Sem4ik)
+info: LOBBY: "Sem4ik" [gen-webserver.internal:49701, uid=345384] has established connections to: 558557, 561621
+debug: GpgNetSend	EstablishedPeer	345384
+debug: Received data of type AddPlayer from 558557 (dBerserkerb)
+debug: GpgNetSend	PlayerOption	345384	Team	3
+debug: GpgNetSend	PlayerOption	345384	Army	1
+debug: GpgNetSend	PlayerOption	345384	StartSpot	2
+debug: GpgNetSend	PlayerOption	345384	Faction	1
+debug: GpgNetSend	PlayerOption	558557	Team	2
+debug: GpgNetSend	PlayerOption	558557	Army	2
+debug: GpgNetSend	PlayerOption	558557	StartSpot	3
+debug: GpgNetSend	PlayerOption	558557	Faction	4
+debug: GpgNetSend	PlayerOption	561621	Team	2
+debug: GpgNetSend	PlayerOption	561621	Army	3
+debug: GpgNetSend	PlayerOption	561621	StartSpot	5
+debug: GpgNetSend	PlayerOption	561621	Faction	1
+debug: Received data of type UpdateLaunchStatus from 558557 (dBerserkerb)
+info: LOBBY: "dBerserkerb" [gen-webserver.internal:63820, uid=558557] has established connections to: 421973, 561621
+debug: GpgNetSend	EstablishedPeer	558557
+info: LOBBY: "dBerserkerb" [gen-webserver.internal:63820, uid=558557] has established connections to: 345384, 421973, 561621
+debug: GpgNetSend	EstablishedPeer	558557
+debug: GpgNetSend	LaunchStatus	Missing local peers
+debug: Received data of type UpdateLaunchStatus from 345384 (Sem4ik)
+debug: Received data of type UpdateLaunchStatus from 558557 (dBerserkerb)
+info: LOBBY: "Sem4ik" [gen-webserver.internal:49701, uid=345384] has established connections to: 421973, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	345384
+info: ConnectToPeer	127.0.0.1:57328	pr0ph3ts1	368921
+info: NET: using deflate compression for sends to gen-webserver.internal:57328.
+info: LOBBY: Adding peer "pr0ph3ts1" [gen-webserver.internal:57328, uid=368921]
+debug: GpgNetSend	LaunchStatus	Missing local peers
+info: NET: using deflate compression for receives from gen-webserver.internal:49702
+info: LOBBY: connection to "wilson_" [gen-webserver.internal:49702, uid=421973] made, status=Pending.
+info: LOBBY: Got join (name="wilson_", uid=421973) from gen-webserver.internal:49702
+debug: Received data of type AddPlayer from 421973 (wilson_)
+debug: GpgNetSend	PlayerOption	421973	Team	2
+debug: GpgNetSend	PlayerOption	421973	Army	1
+debug: GpgNetSend	PlayerOption	421973	StartSpot	1
+debug: GpgNetSend	PlayerOption	421973	Faction	2
+debug: GpgNetSend	PlayerOption	345384	Team	3
+debug: GpgNetSend	PlayerOption	345384	Army	2
+debug: GpgNetSend	PlayerOption	345384	StartSpot	2
+debug: GpgNetSend	PlayerOption	345384	Faction	1
+debug: GpgNetSend	PlayerOption	558557	Team	2
+debug: GpgNetSend	PlayerOption	558557	Army	3
+debug: GpgNetSend	PlayerOption	558557	StartSpot	3
+debug: GpgNetSend	PlayerOption	558557	Faction	4
+debug: GpgNetSend	PlayerOption	561621	Team	2
+debug: GpgNetSend	PlayerOption	561621	Army	4
+debug: GpgNetSend	PlayerOption	561621	StartSpot	5
+debug: GpgNetSend	PlayerOption	561621	Faction	1
+debug: Received data of type UpdateLaunchStatus from 421973 (wilson_)
+info: LOBBY: "wilson_" [gen-webserver.internal:49702, uid=421973] has established connections to: 345384, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	421973
+debug: Received data of type UpdateLaunchStatus from 558557 (dBerserkerb)
+debug: Received data of type UpdateLaunchStatus from 345384 (Sem4ik)
+info: NET: using deflate compression for receives from gen-webserver.internal:57328
+info: LOBBY: connection to "pr0ph3ts1" [gen-webserver.internal:57328, uid=368921] made, status=Pending.
+info: LOBBY: Got join (name="pr0ph3ts1", uid=368921) from gen-webserver.internal:57328
+info: LOBBY: "wilson_" [gen-webserver.internal:49702, uid=421973] has established connections to: 345384, 368921, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	421973
+info: LOBBY: "dBerserkerb" [gen-webserver.internal:63820, uid=558557] has established connections to: 345384, 368921, 421973, 561621
+debug: GpgNetSend	EstablishedPeer	558557
+debug: Received data of type AddPlayer from 368921 (pr0ph3ts1)
+debug: GpgNetSend	PlayerOption	421973	Team	2
+debug: GpgNetSend	PlayerOption	421973	Army	1
+debug: GpgNetSend	PlayerOption	421973	StartSpot	1
+debug: GpgNetSend	PlayerOption	421973	Faction	2
+debug: GpgNetSend	PlayerOption	345384	Team	3
+debug: GpgNetSend	PlayerOption	345384	Army	2
+debug: GpgNetSend	PlayerOption	345384	StartSpot	2
+debug: GpgNetSend	PlayerOption	345384	Faction	1
+debug: GpgNetSend	PlayerOption	558557	Team	2
+debug: GpgNetSend	PlayerOption	558557	Army	3
+debug: GpgNetSend	PlayerOption	558557	StartSpot	3
+debug: GpgNetSend	PlayerOption	558557	Faction	4
+debug: GpgNetSend	PlayerOption	561621	Team	2
+debug: GpgNetSend	PlayerOption	561621	Army	4
+debug: GpgNetSend	PlayerOption	561621	StartSpot	5
+debug: GpgNetSend	PlayerOption	561621	Faction	1
+debug: GpgNetSend	PlayerOption	368921	Team	3
+debug: GpgNetSend	PlayerOption	368921	Army	5
+debug: GpgNetSend	PlayerOption	368921	StartSpot	6
+debug: GpgNetSend	PlayerOption	368921	Faction	1
+debug: Received data of type UpdateLaunchStatus from 368921 (pr0ph3ts1)
+info: LOBBY: "pr0ph3ts1" [gen-webserver.internal:57328, uid=368921] has established connections to: 421973, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	368921
+info: LOBBY: "Sem4ik" [gen-webserver.internal:49701, uid=345384] has established connections to: 368921, 421973, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	345384
+info: LOBBY: "pr0ph3ts1" [gen-webserver.internal:57328, uid=368921] has established connections to: 345384, 421973, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	368921
+debug: GpgNetSend	LaunchStatus	Missing local peers
+debug: Received data of type UpdateLaunchStatus from 421973 (wilson_)
+debug: Received data of type UpdateLaunchStatus from 345384 (Sem4ik)
+debug: Received data of type UpdateLaunchStatus from 558557 (dBerserkerb)
+debug: Received data of type UpdateLaunchStatus from 368921 (pr0ph3ts1)
+debug: Received data of type UpdateLaunchStatus from 421973 (wilson_)
+debug: GpgNetSend	LaunchStatus	Missing local peers
+debug: Received data of type UpdateLaunchStatus from 345384 (Sem4ik)
+debug: Received data of type UpdateLaunchStatus from 558557 (dBerserkerb)
+debug: Received data of type UpdateLaunchStatus from 368921 (pr0ph3ts1)
+debug: Received data of type UpdateLaunchStatus from 421973 (wilson_)
+info: ConnectToPeer	127.0.0.1:57345	saxonia	15289
+info: NET: using deflate compression for sends to gen-webserver.internal:57345.
+info: LOBBY: Adding peer "saxonia" [gen-webserver.internal:57345, uid=15289]
+debug: GpgNetSend	LaunchStatus	Missing local peers
+debug: Received data of type UpdateLaunchStatus from 345384 (Sem4ik)
+debug: Received data of type UpdateLaunchStatus from 558557 (dBerserkerb)
+debug: Received data of type UpdateLaunchStatus from 368921 (pr0ph3ts1)
+debug: Received data of type UpdateLaunchStatus from 421973 (wilson_)
+info: NET: using deflate compression for receives from gen-webserver.internal:57345
+info: LOBBY: connection to "saxonia" [gen-webserver.internal:57345, uid=15289] made, status=Pending.
+info: LOBBY: Got join (name="saxonia", uid=15289) from gen-webserver.internal:57345
+info: LOBBY: "wilson_" [gen-webserver.internal:49702, uid=421973] has established connections to: 15289, 345384, 368921, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	421973
+info: LOBBY: "dBerserkerb" [gen-webserver.internal:63820, uid=558557] has established connections to: 15289, 345384, 368921, 421973, 561621
+debug: GpgNetSend	EstablishedPeer	558557
+debug: GpgNetSend	LaunchStatus	Missing local peers
+debug: Received data of type AddPlayer from 15289 (saxonia)
+debug: GpgNetSend	PlayerOption	421973	Team	2
+debug: GpgNetSend	PlayerOption	421973	Army	1
+debug: GpgNetSend	PlayerOption	421973	StartSpot	1
+debug: GpgNetSend	PlayerOption	421973	Faction	2
+debug: GpgNetSend	PlayerOption	345384	Team	3
+debug: GpgNetSend	PlayerOption	345384	Army	2
+debug: GpgNetSend	PlayerOption	345384	StartSpot	2
+debug: GpgNetSend	PlayerOption	345384	Faction	1
+debug: GpgNetSend	PlayerOption	558557	Team	2
+debug: GpgNetSend	PlayerOption	558557	Army	3
+debug: GpgNetSend	PlayerOption	558557	StartSpot	3
+debug: GpgNetSend	PlayerOption	558557	Faction	4
+debug: GpgNetSend	PlayerOption	15289	Team	3
+debug: GpgNetSend	PlayerOption	15289	Army	4
+debug: GpgNetSend	PlayerOption	15289	StartSpot	4
+debug: GpgNetSend	PlayerOption	15289	Faction	3
+debug: GpgNetSend	PlayerOption	561621	Team	2
+debug: GpgNetSend	PlayerOption	561621	Army	5
+debug: GpgNetSend	PlayerOption	561621	StartSpot	5
+debug: GpgNetSend	PlayerOption	561621	Faction	1
+debug: GpgNetSend	PlayerOption	368921	Team	3
+debug: GpgNetSend	PlayerOption	368921	Army	6
+debug: GpgNetSend	PlayerOption	368921	StartSpot	6
+debug: GpgNetSend	PlayerOption	368921	Faction	1
+debug: Received data of type UpdateLaunchStatus from 15289 (saxonia)
+info: LOBBY: "saxonia" [gen-webserver.internal:57345, uid=15289] has established connections to: 421973, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	15289
+debug: Received data of type UpdateLaunchStatus from 345384 (Sem4ik)
+debug: Received data of type UpdateLaunchStatus from 558557 (dBerserkerb)
+info: LOBBY: "saxonia" [gen-webserver.internal:57345, uid=15289] has established connections to: 345384, 421973, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	15289
+info: LOBBY: "Sem4ik" [gen-webserver.internal:49701, uid=345384] has established connections to: 15289, 368921, 421973, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	345384
+info: LOBBY: "saxonia" [gen-webserver.internal:57345, uid=15289] has established connections to: 345384, 368921, 421973, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	15289
+info: LOBBY: "pr0ph3ts1" [gen-webserver.internal:57328, uid=368921] has established connections to: 15289, 345384, 421973, 558557, 561621
+debug: GpgNetSend	EstablishedPeer	368921
+debug: Received data of type UpdateLaunchStatus from 368921 (pr0ph3ts1)
+debug: Received data of type UpdateLaunchStatus from 421973 (wilson_)
+debug: GpgNetSend	LaunchStatus	Ready
+debug: Received data of type UpdateLaunchStatus from 15289 (saxonia)
+debug: Received data of type UpdateLaunchStatus from 345384 (Sem4ik)
+debug: Received data of type UpdateLaunchStatus from 558557 (dBerserkerb)
+debug: Received data of type UpdateLaunchStatus from 368921 (pr0ph3ts1)
+debug: GpgNetSend	LaunchStatus	Ready
+debug: Received data of type UpdateLaunchStatus from 15289 (saxonia)
+debug: Received data of type UpdateLaunchStatus from 345384 (Sem4ik)
+debug: Received data of type UpdateLaunchStatus from 558557 (dBerserkerb)
+debug: Received data of type UpdateLaunchStatus from 368921 (pr0ph3ts1)
