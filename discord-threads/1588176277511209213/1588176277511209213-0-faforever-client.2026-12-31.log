@@ -1,0 +1,127 @@
+2026-12-31T11:54:35.489966Z  INFO faf_gpui::diagnostics: client diagnostics initialized retained_files=7 max_file_bytes=10485760
+2026-12-31T11:54:35.809065Z  INFO faf_gpui::core: FAF environment environment=Production
+2026-12-31T11:54:35.834368Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:54:35.978020Z  INFO faf_gpui::tray::imp: tray icon added
+2026-12-31T11:54:36.170721Z  WARN faf_app::infra::ice_java_release: could not look for a newer Java ICE adapter reason=the adapter's releases answered HTTP status client error (403 rate limit exceeded) for url (https://api.github.com/repos/FAForever/java-ice-adapter/releases/latest)
+2026-12-31T11:54:37.422598Z  INFO faf_app::infra::irc: chat WebSocket connected
+2026-12-31T11:54:37.439446Z  INFO faf_app::infra::lobby_ws: lobby WebSocket connected
+2026-12-31T11:54:40.323948Z  INFO faf_app::infra::irc: chat join requested channel=#russian
+2026-12-31T11:54:47.443199Z  INFO faf_app::infra::irc: chat join requested channel=#Yøw_clan
+2026-12-31T11:54:47.443217Z  INFO faf_app::infra::irc: chat join requested channel=#aeolus
+2026-12-31T11:54:47.443220Z  INFO faf_app::infra::irc: chat join requested channel=#moderators
+2026-12-31T11:54:47.443222Z  INFO faf_app::infra::irc: chat join requested channel=#russian
+2026-12-31T11:54:47.494738Z  WARN faf_app::infra::irc_session: the chat server refused a channel command numeric=403 channel=#Yøw_clan reason=No such channel
+2026-12-31T11:54:50.846334Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:55:05.849120Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:55:18.743036Z  INFO faf_app::services::maps::catalogue: map vault: loaded disk catalogue entries=9447 age_seconds=Some(666669)
+2026-12-31T11:55:19.332466Z  INFO faf_app::services::mods::catalogue: mod vault: loaded disk catalogue entries=2099 age_seconds=Some(666683)
+2026-12-31T11:55:20.849424Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:55:23.062905Z  INFO faf_app::services::mods::catalogue: mod vault: catalogue refreshed full=true changes=2110 removed=0 pages=22 seconds=3.725447416305542
+2026-12-31T11:55:31.809174Z  INFO faf_app::services::maps::catalogue: map vault: catalogue refreshed full=true changes=9463 pages=95 seconds=13.059039115905762
+2026-12-31T11:55:35.864382Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:55:40.112981Z  INFO faf_app::services::launcher: generating map required by launch map_name="neroxis_map_generator_1.23.0_zl5j6rtys3bia_cagaecaccaaag2dv"
+2026-12-31T11:55:50.874460Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:56:05.886296Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:56:11.473176Z  INFO faf_app::infra::game_updater::update: checked the installed files featured_mod="faf" version=3841 files=19 outdated=0 milliseconds=1409
+2026-12-31T11:56:11.477510Z  INFO faf_app::infra::game_updater::install: resolved retail FA install for fa_path path=C:\Program Files (x86)\Steam\steamapps\common\Supreme Commander Forged Alliance
+2026-12-31T11:56:11.532582Z  WARN faf_app::infra::lobby_ws::session: the message broker refused a frame from this client reason=Invalid message received key=message.invalid request=718230dd-f2c7-4200-a358-8e273dc86ea3
+2026-12-31T11:56:20.894071Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:56:35.880432Z  INFO faf_app::runtime::census: state census total_bytes=8682341 slices=maps=4924056 mods=1721186 chat=1102507 social=608639 mapGenerator=116917 coop=108542 lobby=66751 replays=15270 settings=9281 playerCard=2388 tourney=1469 install=923 training=716 leaderboard=585 auth=443 clientUpdate=361 changelog=228 nav=193 clan=190 events=190 galacticWar=175 guides=143 reporting=142 reviews=139 tutorials=116 session=94 connectivity=86 unitHistory=70 streams=69 uploads=54 linuxRuntime=31 notifications=12
+2026-12-31T11:56:35.907749Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:56:50.919462Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:57:05.929077Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:57:20.932792Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:57:35.949250Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:57:50.957594Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:58:05.970334Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:58:20.975653Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:58:35.990037Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:58:51.002713Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:58:52.233470Z  INFO faf_app::infra::game_updater::update: checked the installed files featured_mod="faf" version=3841 files=19 outdated=0 milliseconds=1
+2026-12-31T11:58:52.237523Z  INFO faf_app::infra::game_updater::install: resolved retail FA install for fa_path path=C:\Program Files (x86)\Steam\steamapps\common\Supreme Commander Forged Alliance
+2026-12-31T11:58:52.291438Z  WARN faf_app::infra::lobby_ws::session: the message broker refused a frame from this client reason=Invalid message received key=message.invalid request=355f0337-1895-430f-930d-5a9f44769819
+2026-12-31T11:59:06.018778Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:59:21.031026Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:59:36.035676Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T11:59:44.451945Z  INFO faf_app::infra::game_updater::update: checked the installed files featured_mod="faf" version=3841 files=19 outdated=0 milliseconds=3
+2026-12-31T11:59:44.460314Z  INFO faf_app::infra::game_updater::install: resolved retail FA install for fa_path path=C:\Program Files (x86)\Steam\steamapps\common\Supreme Commander Forged Alliance
+2026-12-31T11:59:51.051138Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:00:06.055409Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:00:21.067637Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:00:36.082363Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:00:51.099472Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:00:55.267342Z  INFO faf_app::infra::game_updater::update: checked the installed files featured_mod="faf" version=3841 files=19 outdated=0 milliseconds=2
+2026-12-31T12:00:55.271578Z  INFO faf_app::infra::game_updater::install: resolved retail FA install for fa_path path=C:\Program Files (x86)\Steam\steamapps\common\Supreme Commander Forged Alliance
+2026-12-31T12:01:06.101025Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:01:21.110294Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:01:36.123158Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:01:51.124631Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:02:06.133338Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:02:21.144335Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:02:36.156607Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:02:51.163523Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:03:06.176812Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:03:21.187818Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:03:36.196166Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:03:37.587353Z  INFO faf_gpui::notifications: notification skipped id=2026-12-31T12:03:37.584313900+00:00-3 kind=Some(MatchFound) outcome=FocusSuppressed detail=""
+2026-12-31T12:03:39.819447Z  WARN faf_app::infra::lobby_ws::session: game launch message was missing required fields
+2026-12-31T12:03:51.206594Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:04:06.222488Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:04:21.234821Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:04:36.241062Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:04:51.255718Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:04:55.775146Z ERROR : failed to get window placement: Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:04:55.776799Z ERROR : Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:04:55.777636Z ERROR : failed to get window placement: Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:04:55.778542Z ERROR : Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:04:55.791651Z ERROR : Недопустимый дескриптор окна. (0x80040102)
+2026-12-31T12:04:55.791760Z ERROR : Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:04:55.811829Z  INFO faf_gpui::exit: removed generated maps on exit count=1
+2026-12-31T12:37:29.750194Z  INFO faf_gpui::diagnostics: client diagnostics initialized retained_files=7 max_file_bytes=10485760
+2026-12-31T12:37:29.971012Z  INFO faf_gpui::core: FAF environment environment=Production
+2026-12-31T12:37:29.983343Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:37:30.050382Z  INFO faf_gpui::tray::imp: tray icon added
+2026-12-31T12:37:30.234496Z  WARN faf_app::infra::ice_java_release: could not look for a newer Java ICE adapter reason=the adapter's releases answered HTTP status client error (403 rate limit exceeded) for url (https://api.github.com/repos/FAForever/java-ice-adapter/releases/latest)
+2026-12-31T12:37:30.582304Z  INFO faf_app::infra::lobby_ws: lobby WebSocket connected
+2026-12-31T12:37:30.622379Z  INFO faf_app::infra::irc: chat WebSocket connected
+2026-12-31T12:37:33.266829Z  INFO faf_app::infra::irc: chat join requested channel=#russian
+2026-12-31T12:37:35.515226Z ERROR : failed to get window placement: Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:37:35.516360Z ERROR : Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:37:35.516916Z ERROR : failed to get window placement: Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:37:35.517034Z ERROR : Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:37:35.517802Z ERROR : Недопустимый дескриптор окна. (0x80040102)
+2026-12-31T12:37:35.517867Z ERROR : Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:37:35.539728Z ERROR : Недопустимый дескриптор окна. (0x80070578)
+2026-12-31T12:42:15.575132Z  INFO faf_gpui::diagnostics: client diagnostics initialized retained_files=7 max_file_bytes=10485760
+2026-12-31T12:42:15.787278Z  INFO faf_gpui::core: FAF environment environment=Production
+2026-12-31T12:42:15.799705Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:42:15.862207Z  INFO faf_gpui::tray::imp: tray icon added
+2026-12-31T12:42:16.112156Z  WARN faf_app::infra::ice_java_release: could not look for a newer Java ICE adapter reason=the adapter's releases answered HTTP status client error (403 rate limit exceeded) for url (https://api.github.com/repos/FAForever/java-ice-adapter/releases/latest)
+2026-12-31T12:42:16.488030Z  INFO faf_app::infra::irc: chat WebSocket connected
+2026-12-31T12:42:16.523932Z  INFO faf_app::infra::lobby_ws: lobby WebSocket connected
+2026-12-31T12:42:19.234506Z  INFO faf_app::infra::irc: chat join requested channel=#russian
+2026-12-31T12:42:28.202455Z  INFO faf_app::infra::irc: chat join requested channel=#Yøw_clan
+2026-12-31T12:42:28.202467Z  INFO faf_app::infra::irc: chat join requested channel=#aeolus
+2026-12-31T12:42:28.202469Z  INFO faf_app::infra::irc: chat join requested channel=#moderators
+2026-12-31T12:42:28.202471Z  INFO faf_app::infra::irc: chat join requested channel=#russian
+2026-12-31T12:42:28.253896Z  WARN faf_app::infra::irc_session: the chat server refused a channel command numeric=403 channel=#Yøw_clan reason=No such channel
+2026-12-31T12:42:30.804193Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:42:30.899168Z  INFO faf_app::services::mods::catalogue: mod vault: loaded disk catalogue entries=2110 age_seconds=Some(2827)
+2026-12-31T12:42:30.969407Z  INFO faf_app::services::maps::catalogue: map vault: loaded disk catalogue entries=9463 age_seconds=Some(2819)
+2026-12-31T12:42:30.982281Z  INFO faf_app::services::mods::catalogue: mod vault: catalogue refreshed full=false changes=1 removed=0 pages=1 seconds=0.07480209320783615
+2026-12-31T12:42:31.318092Z  INFO faf_app::services::maps::catalogue: map vault: catalogue refreshed full=false changes=91 pages=1 seconds=0.337772011756897
+2026-12-31T12:42:34.757767Z  INFO faf_gpui::notifications: notification skipped id=2026-12-31T12:42:34.750816300+00:00-1 kind=Some(PrivateMessage) outcome=FocusSuppressed detail=""
+2026-12-31T12:42:36.175540Z  INFO faf_gpui::notifications: notification skipped id=2026-12-31T12:42:36.175460800+00:00-2 kind=Some(PrivateMessage) outcome=Cooldown detail=""
+2026-12-31T12:42:45.820409Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:43:00.827978Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:43:15.842123Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:43:30.849362Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:43:34.624291Z  INFO faf_app::infra::game_updater::update: checked the installed files featured_mod="faf" version=3841 files=19 outdated=0 milliseconds=5
+2026-12-31T12:43:34.629300Z  INFO faf_app::infra::game_updater::install: resolved retail FA install for fa_path path=C:\Program Files (x86)\Steam\steamapps\common\Supreme Commander Forged Alliance
+2026-12-31T12:43:34.685928Z  WARN faf_app::infra::lobby_ws::session: the message broker refused a frame from this client reason=Invalid message received key=message.invalid request=347924de-fe93-4a95-b5ea-7dab060e8d6e
+2026-12-31T12:43:45.854996Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:44:00.860132Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:44:15.834392Z  INFO faf_app::runtime::census: state census total_bytes=8445521 slices=maps=4899933 mods=1721186 chat=1104686 social=626526 lobby=72941 settings=9323 mapGenerator=1804 tourney=1469 replays=1391 install=923 training=716 leaderboard=585 auth=443 playerCard=432 clientUpdate=361 notifications=351 changelog=228 nav=193 clan=190 events=190 galacticWar=175 coop=156 guides=143 reporting=142 reviews=139 tutorials=116 session=94 connectivity=86 unitHistory=70 streams=69 uploads=54 linuxRuntime=31
+2026-12-31T12:44:15.869865Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:44:30.881262Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
+2026-12-31T12:44:45.896258Z  WARN faf_app::infra::discord: Discord rich presence disconnected reason=Discord is not running
