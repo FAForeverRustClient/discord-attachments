@@ -1,0 +1,123 @@
+2027-01-01T17:42:08.428682Z  INFO faf_gpui::diagnostics: client diagnostics initialized retained_files=7 max_file_bytes=10485760
+2027-01-01T17:42:08.652196Z  INFO faf_gpui::core: FAF environment environment=Production
+2027-01-01T17:42:08.742807Z  INFO faf_gpui::tray::imp: tray icon added
+2027-01-01T17:42:09.190129Z  INFO faf_app::infra::discord: Discord rich presence connected
+2027-01-01T17:42:09.279839Z  INFO faf_app::services::web_link: web link connected browsers=0
+2027-01-01T17:42:09.312549Z  INFO faf_app::infra::irc: chat WebSocket connected
+2027-01-01T17:42:09.423548Z  INFO faf_app::infra::lobby_ws: lobby WebSocket connected
+2027-01-01T17:42:10.306432Z  INFO faf_app::infra::ice_java_release: downloaded the Java ICE adapter version=3.4.5
+2027-01-01T17:42:12.047571Z  INFO faf_app::infra::irc: chat join requested channel=#aeolus
+2027-01-01T17:42:12.047582Z  INFO faf_app::infra::irc: chat join requested channel=#e_clan
+2027-01-01T17:42:12.876405Z  INFO faf_app::services::maps::catalogue: map vault: loaded disk catalogue entries=9456 age_seconds=Some(711391)
+2027-01-01T17:42:13.649438Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.5 cpu_cores=0.12 ram_mib=240 committed_mib=262 peak_mib=276 images_mib=37 decoded=13 draws=49 screen="nav.tab.news.label"
+2027-01-01T17:42:22.345051Z  INFO faf_app::services::maps::catalogue: map vault: catalogue refreshed full=true changes=9463 pages=95 seconds=9.462934494018555
+2027-01-01T17:43:03.655141Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=168 committed_mib=184 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T17:44:08.682141Z  INFO faf_app::runtime::census: state census total_bytes=6425505 slices=maps=4909106 chat=839173 social=369359 clientUpdate=164124 lobby=124923 settings=8482 mapGenerator=1804 tourney=1469 replays=1212 install=921 training=716 mods=593 leaderboard=585 playerCard=432 changelog=228 nav=193 clan=190 events=190 galacticWar=175 coop=156 auth=143 guides=143 reporting=142 reviews=139 tutorials=116 session=94 connectivity=86 unitHistory=70 streams=69 uploads=54 linuxRuntime=31 notifications=12
+2027-01-01T17:52:08.659153Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=162 committed_mib=183 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T18:02:08.663188Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=161 committed_mib=183 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T18:12:08.667242Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=162 committed_mib=184 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T18:14:08.675784Z  INFO faf_app::runtime::census: state census total_bytes=6447851 slices=maps=4909106 chat=842892 social=386353 clientUpdate=164124 lobby=126556 settings=8482 mapGenerator=1804 tourney=1469 replays=1212 install=921 training=716 mods=593 leaderboard=585 playerCard=432 changelog=228 nav=193 clan=190 events=190 galacticWar=175 coop=156 auth=143 guides=143 reporting=142 reviews=139 tutorials=116 session=94 connectivity=86 unitHistory=70 streams=69 uploads=54 linuxRuntime=31 notifications=12
+2027-01-01T18:22:08.670970Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=162 committed_mib=184 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T18:32:08.675035Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=163 committed_mib=185 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T18:42:08.678201Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=163 committed_mib=184 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T18:44:08.678165Z  INFO faf_app::runtime::census: state census total_bytes=6465337 slices=maps=4909106 chat=846850 social=399351 clientUpdate=164124 lobby=127086 settings=8482 mapGenerator=1804 tourney=1469 replays=1212 install=921 training=716 mods=593 leaderboard=585 playerCard=432 changelog=228 nav=193 clan=190 events=190 galacticWar=175 coop=156 auth=143 guides=143 reporting=142 reviews=139 tutorials=116 session=94 connectivity=86 unitHistory=70 streams=69 uploads=54 linuxRuntime=31 notifications=12
+2027-01-01T18:52:08.681933Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=164 committed_mib=186 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T19:02:08.686487Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=163 committed_mib=185 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T19:12:08.690191Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=163 committed_mib=185 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T19:14:08.681452Z  INFO faf_app::runtime::census: state census total_bytes=6484268 slices=maps=4909106 chat=850397 social=410687 clientUpdate=164124 lobby=131134 settings=8482 mapGenerator=1804 tourney=1469 replays=1212 install=921 training=716 mods=593 leaderboard=585 playerCard=432 changelog=228 nav=193 clan=190 events=190 galacticWar=175 coop=156 auth=143 guides=143 reporting=142 reviews=139 tutorials=116 session=94 connectivity=86 unitHistory=70 streams=69 uploads=54 linuxRuntime=31 notifications=12
+2027-01-01T19:22:08.693594Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=163 committed_mib=185 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T19:32:08.697410Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=164 committed_mib=186 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T19:42:08.701767Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.0 cpu_cores=0.00 ram_mib=164 committed_mib=186 peak_mib=437 images_mib=0 decoded=36 draws=0 screen="nav.tab.maps.label"
+2027-01-01T19:44:08.680673Z  INFO faf_app::runtime::census: state census total_bytes=6497189 slices=maps=4909106 chat=854762 social=414944 clientUpdate=164124 lobby=135433 settings=8482 mapGenerator=1804 tourney=1469 replays=1212 install=921 training=716 mods=593 leaderboard=585 playerCard=432 changelog=228 nav=193 clan=190 events=190 galacticWar=175 coop=156 auth=143 guides=143 reporting=142 reviews=139 tutorials=116 session=94 connectivity=86 unitHistory=70 streams=69 uploads=54 linuxRuntime=31 notifications=12
+2027-01-01T19:49:23.710368Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:49:23.710714Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:49:23.710725Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:49:23.710768Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:49:23.712940Z ERROR : Invalid window handle (0x80040102)
+2027-01-01T19:49:23.712999Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:49:23.733480Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:49:27.800714Z  INFO faf_gpui::diagnostics: client diagnostics initialized retained_files=7 max_file_bytes=10485760
+2027-01-01T19:49:27.988353Z  INFO faf_gpui::core: FAF environment environment=Production
+2027-01-01T19:49:28.030594Z  INFO faf_gpui::tray::imp: tray icon added
+2027-01-01T19:49:28.186555Z  INFO faf_app::infra::discord: Discord rich presence connected
+2027-01-01T19:49:28.566401Z  INFO faf_app::services::web_link: web link connected browsers=0
+2027-01-01T19:49:28.725673Z  INFO faf_app::infra::irc: chat WebSocket connected
+2027-01-01T19:49:32.988385Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.3 cpu_cores=0.07 ram_mib=191 committed_mib=224 peak_mib=260 images_mib=37 decoded=10 draws=100 screen="nav.tab.news.label"
+2027-01-01T19:49:36.867377Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:49:36.867525Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:49:36.867582Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:49:36.867633Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:49:36.868066Z ERROR : Invalid window handle (0x80040102)
+2027-01-01T19:49:36.868109Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:49:36.871157Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:49:44.346430Z  INFO faf_gpui::diagnostics: client diagnostics initialized version="1.3.0" retained_files=7 max_file_bytes=10485760
+2027-01-01T19:49:44.348623Z  INFO faf_gpui::core: FAF environment environment=Production
+2027-01-01T19:49:44.349535Z  INFO faf_gpui::core: FAF addresses region=Default
+2027-01-01T19:49:44.586110Z  INFO faf_app::services::web_link: web link connected browsers=0
+2027-01-01T19:49:44.591606Z  INFO faf_gpui::tray::imp: tray icon added
+2027-01-01T19:49:44.619103Z  INFO faf_app::infra::discord: Discord rich presence connected
+2027-01-01T19:49:44.632773Z  INFO faf_app::infra::irc: chat WebSocket connected
+2027-01-01T19:49:46.213727Z  INFO faf_app::infra::ice_release: downloaded the Go ICE adapter version=0.3.1
+2027-01-01T19:49:49.544561Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.6 cpu_cores=0.14 ram_mib=140 committed_mib=152 peak_mib=280 images_mib=16 decoded=11 draws=80 screen="nav.tab.news.label"
+2027-01-01T19:49:53.610881Z  INFO faf_app::services::maps::catalogue: map vault: loaded disk catalogue entries=9463 age_seconds=Some(7651)
+2027-01-01T19:49:54.069571Z  INFO faf_app::services::maps::catalogue: map vault: catalogue refreshed full=false changes=215 pages=3 seconds=0.4529232978820801
+2027-01-01T19:49:59.618128Z ERROR faf_app::infra::lobby_ws: could not open lobby WebSocket error=HTTP error: 504 Gateway Timeout
+2027-01-01T19:50:01.120473Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:50:01.120641Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:50:01.120677Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:50:01.120797Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:50:01.124776Z ERROR : Invalid window handle (0x80040102)
+2027-01-01T19:50:01.124941Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:50:01.130042Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:50:20.450915Z  INFO faf_gpui::diagnostics: client diagnostics initialized version="1.3.0" retained_files=7 max_file_bytes=10485760
+2027-01-01T19:50:20.453198Z  INFO faf_gpui::core: FAF environment environment=Production
+2027-01-01T19:50:20.453796Z  INFO faf_gpui::core: FAF addresses region=Default
+2027-01-01T19:50:20.668803Z  INFO faf_gpui::tray::imp: tray icon added
+2027-01-01T19:50:20.708096Z  INFO faf_app::infra::discord: Discord rich presence connected
+2027-01-01T19:50:20.715990Z  INFO faf_app::services::web_link: web link connected browsers=0
+2027-01-01T19:50:20.754158Z  INFO faf_app::infra::irc: chat WebSocket connected
+2027-01-01T19:50:21.942182Z  INFO faf_app::services::mods::catalogue: mod vault: loaded disk catalogue entries=2100 age_seconds=Some(521358)
+2027-01-01T19:50:22.066773Z  INFO faf_app::services::mods::catalogue: mod vault: catalogue refreshed full=false changes=42 removed=0 pages=1 seconds=0.1210595965385437
+2027-01-01T19:50:22.509330Z  INFO faf_app::services::maps::catalogue: map vault: loaded disk catalogue entries=9463 age_seconds=Some(7680)
+2027-01-01T19:50:22.791594Z  INFO faf_app::services::maps::catalogue: map vault: catalogue refreshed full=false changes=106 pages=2 seconds=0.27680498361587524
+2027-01-01T19:50:25.634416Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.4 cpu_cores=0.10 ram_mib=174 committed_mib=181 peak_mib=285 images_mib=16 decoded=11 draws=67 screen="nav.tab.chat.label"
+2027-01-01T19:50:35.768234Z ERROR faf_app::infra::lobby_ws: could not open lobby WebSocket error=HTTP error: 504 Gateway Timeout
+2027-01-01T19:50:50.926635Z ERROR faf_app::infra::lobby_ws: could not open lobby WebSocket error=HTTP error: 504 Gateway Timeout
+2027-01-01T19:51:04.435872Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:51:04.436010Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:51:04.436161Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:51:04.436299Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:51:04.439808Z ERROR : Invalid window handle (0x80040102)
+2027-01-01T19:51:04.439942Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:51:04.445432Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:52:02.162029Z  INFO faf_gpui::diagnostics: client diagnostics initialized version="1.3.0" retained_files=7 max_file_bytes=10485760
+2027-01-01T19:52:02.164287Z  INFO faf_gpui::core: FAF environment environment=Production
+2027-01-01T19:52:02.164944Z  INFO faf_gpui::core: FAF addresses region=Default
+2027-01-01T19:52:02.372724Z  INFO faf_gpui::tray::imp: tray icon added
+2027-01-01T19:52:02.374670Z  INFO faf_app::infra::discord: Discord rich presence connected
+2027-01-01T19:52:02.424886Z  INFO faf_app::services::web_link: web link connected browsers=0
+2027-01-01T19:52:02.477896Z  INFO faf_app::infra::irc: chat WebSocket connected
+2027-01-01T19:52:03.506736Z  INFO faf_app::services::maps::catalogue: map vault: loaded disk catalogue entries=9463 age_seconds=Some(7781)
+2027-01-01T19:52:03.792889Z  INFO faf_app::services::maps::catalogue: map vault: catalogue refreshed full=false changes=109 pages=2 seconds=0.28065380454063416
+2027-01-01T19:52:07.333886Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.3 cpu_cores=0.08 ram_mib=135 committed_mib=152 peak_mib=278 images_mib=16 decoded=11 draws=31 screen="nav.tab.news.label"
+2027-01-01T19:52:17.459149Z ERROR faf_app::infra::lobby_ws: could not open lobby WebSocket error=HTTP error: 504 Gateway Timeout
+2027-01-01T19:52:32.651406Z ERROR faf_app::infra::lobby_ws: could not open lobby WebSocket error=HTTP error: 504 Gateway Timeout
+2027-01-01T19:52:47.850527Z ERROR faf_app::infra::lobby_ws: could not open lobby WebSocket error=HTTP error: 504 Gateway Timeout
+2027-01-01T19:52:53.593008Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:52:53.593159Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:52:53.593208Z ERROR : failed to get window placement: Invalid window handle. (0x80070578)
+2027-01-01T19:52:53.593319Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:52:53.594037Z ERROR : Invalid window handle (0x80040102)
+2027-01-01T19:52:53.594081Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:52:53.600733Z ERROR : Invalid window handle. (0x80070578)
+2027-01-01T19:59:09.289451Z  INFO faf_gpui::diagnostics: client diagnostics initialized version="1.3.0" retained_files=7 max_file_bytes=10485760
+2027-01-01T19:59:09.291926Z  INFO faf_gpui::core: FAF environment environment=Production
+2027-01-01T19:59:09.292629Z  INFO faf_gpui::core: FAF addresses region=Default
+2027-01-01T19:59:09.498761Z  INFO faf_gpui::tray::imp: tray icon added
+2027-01-01T19:59:09.500087Z  INFO faf_app::infra::discord: Discord rich presence connected
+2027-01-01T19:59:09.645787Z  INFO faf_app::services::web_link: web link connected browsers=0
+2027-01-01T19:59:09.662155Z  INFO faf_app::infra::irc: chat WebSocket connected
+2027-01-01T19:59:13.450523Z  INFO faf_app::services::maps::catalogue: map vault: loaded disk catalogue entries=9463 age_seconds=Some(8211)
+2027-01-01T19:59:13.755534Z  INFO faf_app::services::maps::catalogue: map vault: catalogue refreshed full=false changes=118 pages=2 seconds=0.2986035943031311
+2027-01-01T19:59:14.461440Z  INFO faf_gpui::resource_log: resource usage reason=Routine cpu_percent=0.4 cpu_cores=0.09 ram_mib=184 committed_mib=200 peak_mib=281 images_mib=16 decoded=11 draws=34 screen="nav.tab.chat.label"
+2027-01-01T19:59:24.705252Z ERROR faf_app::infra::lobby_ws: could not open lobby WebSocket error=HTTP error: 504 Gateway Timeout
